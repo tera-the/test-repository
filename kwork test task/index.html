@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Test task</title>
+</head>
+
+<body>
+
+    <nav>
+        <img src="assets/logo.svg" alt="Logo">
+
+        <div class="nav-links">
+
+            <div class="nav-item active">
+                <img src="assets/Group 1568.svg" alt="">
+                <a href="#">Журнал менеджеров</a>
+            </div>
+
+            <div class="nav-item">
+                <img src="assets/Group.svg" alt="">
+                <a href="#">РЕЗЮМЕ</a>
+            </div>
+            <div class="nav-item">
+                <img src="assets/Group (1).svg" alt="">
+                <a href="#">КОМПАНИИ</a>
+
+            </div>
+            <div class="nav-item">
+                <img src="assets/Group (2).svg" alt="">
+                <a href="#">ИМПОРТ</a>
+
+            </div>
+            <div class="nav-item">
+                <img src="assets/Group (3).svg" alt="">
+                <a href="#">ОБЪЯВЛЕНИЯ</a>
+
+            </div>
+            <div class="nav-item">
+                <img src="assets/Group (4).svg" alt="">
+                <a href="#">EMAIL ПИСЬМА</a>
+
+            </div>
+            <div class="nav-item">
+                <img src="assets/Group (5).svg" alt="">
+                <a href="#">EMAIL НАСТРОЙКИ</a>
+
+            </div>
+        </div>
+
+    </nav>
+
+    <div class="container">
+        <section class="import-section">
+            <h2>Импорт   из xml/xlsx/dosx</h2>
+            <form class="import-form">
+
+                <div class="form-top">
+
+                    <div class="date-group">
+                        <div class="fake-input">
+                            <span>ДАТА ОТ</span>
+                            <span class="blue">12.05.2023</span>
+                        </div>
+                        <div class="fake-input">
+                            <span>ДАТА ОТ</span>
+                            <span class="blue">12.05.2023</span>
+                        </div>
+                    </div>
+
+                    <label class="checkbox-form">
+                        <div class="checkbox-group">
+                            <input type="checkbox">
+                            <span>Все импортировать оъявления</span>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <input type="checkbox">
+                            <span>Не проверять на повторы</span>
+                        </div>
+
+                    </label>
+
+                </div>
+
+                <div class="form-bottom">
+                    <div class="input-group left">
+                        <label>Укажите тип файла</label>
+
+                        <select>
+                            <option></option>
+                        </select>
+                    </div>
+
+                    <div class="input-group flex-grow">
+                        <label>Укажите путь к файлу</label>
+
+                        <input type="text">
+                    </div>
+
+                    <img src="assets/skrepka.svg">
+
+                    <button class="import-btn" type="submit">
+                        Начать Импорт
+                    </button>
+
+                </div>
+
+
+            </form>
+
+        </section>
+        <div class="import-footer"></div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
